@@ -1,0 +1,7 @@
+services:
+    worker:
+        image: jacoblincool/workerd
+        volumes:
+            - ./worker:/worker
+        ports:
+            - "8080:8080"
